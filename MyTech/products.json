@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Producto 1", "price": 50, "image": "products/6f5505b51b0565aa69fdb4dc596e2102.jpg" },
+  { "id": 2, "name": "Producto 2", "price": 35, "image": "products/44a391c2434ae81ce15d266f7758d73e.jpg" },
+  { "id": 3, "name": "Producto 3", "price": 40, "image": "products/ae425a6d60195f1d7ad8e1d55c60ef53.jpg" },
+  { "id": 4, "name": "Producto 4", "price": 25, "image": "products/d172341ebfe8f80c1c0b36538bdd9f39.jpg" },
+  { "id": 5, "name": "Producto 5", "price": 30, "image": "products/ef5aa812376d119d4ea778a619b87194.jpg" },
+  { "id": 6, "name": "Producto Negocio", "price": 60, "image": "products/para_negocio.jpg" }
+]
